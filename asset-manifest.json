@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/newweb/static/css/main.0d814fa5.css",
+    "main.js": "/newweb/static/js/main.89e5059f.js",
+    "static/media/s1.jpg": "/newweb/static/media/s1.1dd520fb7663005b986e.jpg",
+    "static/media/s17.jpg": "/newweb/static/media/s17.663ef57f5473a7d83318.jpg",
+    "static/media/s30.jpg": "/newweb/static/media/s30.74426d8c84315017ed1f.jpg",
+    "static/media/s5.jpg": "/newweb/static/media/s5.b738963f0400e681cb17.jpg",
+    "index.html": "/newweb/index.html",
+    "main.0d814fa5.css.map": "/newweb/static/css/main.0d814fa5.css.map",
+    "main.89e5059f.js.map": "/newweb/static/js/main.89e5059f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0d814fa5.css",
+    "static/js/main.89e5059f.js"
+  ]
+}
